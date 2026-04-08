@@ -1,0 +1,24 @@
+
+# --- PAYLOAD WITH LOWEST POSSIBLE RUL ---
+{
+  "engine_id": 1,
+  "cycle": 1,
+  "op_setting_1": -0.0007,
+  "op_setting_2": -0.0004,
+  "op_setting_3": 100.0,
+  "sensor_2": 641.82,
+  "sensor_3": 1589.7,
+  "sensor_4": 1400.6,
+  "sensor_7": 554.36,
+  "sensor_8": 2388.06,
+  "sensor_9": 9046.19,
+  "sensor_11": 47.47,
+  "sensor_12": 521.66,
+  "sensor_13": 2388.02,
+  "sensor_14": 8138.62,
+  "sensor_15": 8.4195,
+  "sensor_17": 392.0,
+  "sensor_20": 39.06,
+  "sensor_21": 23.419
+}
+# API Prediction for this payload will be: 121.03

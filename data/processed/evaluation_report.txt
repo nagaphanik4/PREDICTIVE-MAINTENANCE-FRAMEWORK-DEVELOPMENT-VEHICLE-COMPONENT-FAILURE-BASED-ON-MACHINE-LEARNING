@@ -1,0 +1,108 @@
+======================================================================
+  MODEL EVALUATION REPORT
+  Generated: 2026-04-09 00:51:40
+======================================================================
+
+            Model  RMSE  MAE     R²  MAPE (%)  Precision  Recall     F1
+    Random Forest 10.38 6.79 0.9381     11.24     0.9302  0.8883 0.9088
+Gradient Boosting 10.80 7.23 0.9330     12.34     0.9406  0.8967 0.9181
+          XGBoost 10.70 7.20 0.9342     12.47     0.9333  0.8867 0.9094
+
+
+🏆 Best Model: Random Forest (RMSE: 10.38)
+
+RMSE Threshold: 35.0
+Passes Threshold: ✅ YES
+
+
+──────────────────────────────────────────────────
+  Random Forest — Detailed Metrics
+──────────────────────────────────────────────────
+  rmse                     : 10.38280828265082
+  mae                      : 6.788001821054111
+  r2                       : 0.938051403802131
+  mape                     : 11.239229801707973
+  mean_residual            : -0.4585943835803882
+  std_residual             : 10.372675596278475
+  precision                : 0.9301919720767888
+  recall                   : 0.8883333333333333
+  f1                       : 0.9087809036658141
+  true_positives           : 533
+  false_positives          : 40
+  true_negatives           : 3430
+  false_negatives          : 67
+  critical_threshold       : 30
+
+  Top 10 Feature Importances:
+    cycle_squared                           : 0.509231
+    cycle_norm                              : 0.426958
+    sensor_14_rmean_10                      : 0.003439
+    sensor_9_rstd_10                        : 0.002503
+    sensor_4_rstd_10                        : 0.002068
+    sensor_12_rstd_10                       : 0.002048
+    sensor_20_rstd_10                       : 0.001794
+    sensor_21_rstd_10                       : 0.001783
+    sensor_3_rstd_10                        : 0.001744
+    sensor_15_rmean_10                      : 0.001654
+
+
+──────────────────────────────────────────────────
+  Gradient Boosting — Detailed Metrics
+──────────────────────────────────────────────────
+  rmse                     : 10.797904319781802
+  mae                      : 7.229612829797033
+  r2                       : 0.9329990825868206
+  mape                     : 12.341468460589404
+  mean_residual            : -0.6258220230210806
+  std_residual             : 10.779753452406242
+  precision                : 0.9405594405594405
+  recall                   : 0.8966666666666666
+  f1                       : 0.9180887372013652
+  true_positives           : 538
+  false_positives          : 34
+  true_negatives           : 3436
+  false_negatives          : 62
+  critical_threshold       : 30
+
+  Top 10 Feature Importances:
+    cycle_norm                              : 0.562344
+    cycle_squared                           : 0.371974
+    sensor_14_rmean_10                      : 0.005901
+    sensor_9_rmean_10                       : 0.003086
+    sensor_9_rstd_10                        : 0.003027
+    sensor_12_rstd_10                       : 0.002067
+    sensor_3_rstd_10                        : 0.001990
+    sensor_4_rstd_10                        : 0.001961
+    sensor_15_rmean_10                      : 0.001891
+    sensor_7_rstd_10                        : 0.001808
+
+
+──────────────────────────────────────────────────
+  XGBoost — Detailed Metrics
+──────────────────────────────────────────────────
+  rmse                     : 10.6971464945811
+  mae                      : 7.197085786775596
+  r2                       : 0.9342436518200339
+  mape                     : 12.471172676063501
+  mean_residual            : -0.4951536223090984
+  std_residual             : 10.685680418992646
+  precision                : 0.9333333333333333
+  recall                   : 0.8866666666666667
+  f1                       : 0.9094017094017094
+  true_positives           : 532
+  false_positives          : 38
+  true_negatives           : 3432
+  false_negatives          : 68
+  critical_threshold       : 30
+
+  Top 10 Feature Importances:
+    cycle_norm                              : 0.445735
+    cycle_squared                           : 0.117392
+    sensor_4_rmean_10                       : 0.109225
+    sensor_9_rmean_5                        : 0.018323
+    sensor_4_rmean_5                        : 0.014387
+    sensor_20_rmean_5                       : 0.010038
+    sensor_14_rmean_10                      : 0.009869
+    sensor_17_rmean_10                      : 0.008717
+    sensor_14_rmean_5                       : 0.007710
+    sensor_15_rmean_10                      : 0.006797

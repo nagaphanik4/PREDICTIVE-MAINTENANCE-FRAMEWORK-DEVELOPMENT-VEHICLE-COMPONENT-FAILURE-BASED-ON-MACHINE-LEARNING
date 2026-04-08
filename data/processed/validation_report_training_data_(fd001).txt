@@ -1,0 +1,57 @@
+======================================================================
+  DATA VALIDATION REPORT — Training Data (FD001)
+======================================================================
+
+  Check                               Status     Details
+  ----------------------------------- ---------- ------------------------------
+  Column count                        ✓ PASS     27 columns (expected 27)
+  Column names                        ✓ PASS     All expected columns present
+  Data types (ID/Cycle)               ✓ PASS     engine_id=int64, cycle=int64
+  Data types (Sensors)                ✓ PASS     All sensor columns are numeric
+  Missing values                      ✓ PASS     No NaN or null values found
+  Duplicate rows                      ✓ PASS     No exact duplicate rows found
+  Engine ID range                     ✓ PASS     Range [1, 100] within expected [1, 500]
+  Cycle range                         ✓ PASS     Range [1, 362] within expected [1, 1000]
+  Sensor value bounds                 ✓ PASS     No extreme negative sensor values detected
+  Constant sensor detection           ✓ PASS     Found 6 constant sensors: sensor_1, sensor_5, sensor_10, sensor_16, sensor_18, sensor_19
+  Cycle sequence integrity            ✓ PASS     All 100 engines have sequential cycles
+  Minimum trajectory length           ✓ PASS     All engines have ≥ 10 cycles
+  RUL non-negative                    ✓ PASS     All RUL values ≥ 0
+  RUL monotonic decrease              ✓ PASS     RUL decreases (or stays flat when capped) for all engines
+  RUL terminal value                  ✓ PASS     All engines end with RUL = 0 (failure point)
+  Statistical summary                 ✓ PASS     Computed stats for 21 sensors
+
+  ⚠️  WARNINGS (1):
+     • These 6 sensors will be dropped during preprocessing as they carry no predictive information.
+
+  📊 Constant (zero-variance) sensors to drop:
+     sensor_1, sensor_5, sensor_10, sensor_16, sensor_18, sensor_19
+
+======================================================================
+  Overall: ✅ ALL CHECKS PASSED
+======================================================================
+
+--- Sensor Statistics ---
+
+             count       mean      std        min        25%        50%        75%        max  variance
+sensor_1   20631.0   518.6700   0.0000   518.6700   518.6700   518.6700   518.6700   518.6700    0.0000
+sensor_2   20631.0   642.6809   0.5001   641.2100   642.3250   642.6400   643.0000   644.5300    0.2501
+sensor_3   20631.0  1590.5231   6.1311  1571.0400  1586.2600  1590.1000  1594.3800  1616.9100   37.5910
+sensor_4   20631.0  1408.9338   9.0006  1382.2500  1402.3600  1408.0400  1414.5550  1441.4900   81.0109
+sensor_5   20631.0    14.6200   0.0000    14.6200    14.6200    14.6200    14.6200    14.6200    0.0000
+sensor_6   20631.0    21.6098   0.0014    21.6000    21.6100    21.6100    21.6100    21.6100    0.0000
+sensor_7   20631.0   553.3677   0.8851   549.8500   552.8100   553.4400   554.0100   556.0600    0.7834
+sensor_8   20631.0  2388.0967   0.0710  2387.9000  2388.0500  2388.0900  2388.1400  2388.5600    0.0050
+sensor_9   20631.0  9065.2429  22.0829  9021.7300  9053.1000  9060.6600  9069.4200  9244.5900  487.6536
+sensor_10  20631.0     1.3000   0.0000     1.3000     1.3000     1.3000     1.3000     1.3000    0.0000
+sensor_11  20631.0    47.5412   0.2671    46.8500    47.3500    47.5100    47.7000    48.5300    0.0713
+sensor_12  20631.0   521.4135   0.7376   518.6900   520.9600   521.4800   521.9500   523.3800    0.5440
+sensor_13  20631.0  2388.0962   0.0719  2387.8800  2388.0400  2388.0900  2388.1400  2388.5600    0.0052
+sensor_14  20631.0  8143.7527  19.0762  8099.9400  8133.2450  8140.5400  8148.3100  8293.7200  363.9005
+sensor_15  20631.0     8.4421   0.0375     8.3249     8.4149     8.4389     8.4656     8.5848    0.0014
+sensor_16  20631.0     0.0300   0.0000     0.0300     0.0300     0.0300     0.0300     0.0300    0.0000
+sensor_17  20631.0   393.2107   1.5488   388.0000   392.0000   393.0000   394.0000   400.0000    2.3987
+sensor_18  20631.0  2388.0000   0.0000  2388.0000  2388.0000  2388.0000  2388.0000  2388.0000    0.0000
+sensor_19  20631.0   100.0000   0.0000   100.0000   100.0000   100.0000   100.0000   100.0000    0.0000
+sensor_20  20631.0    38.8163   0.1807    38.1400    38.7000    38.8300    38.9500    39.4300    0.0327
+sensor_21  20631.0    23.2897   0.1083    22.8942    23.2218    23.2979    23.3668    23.6184    0.0117
